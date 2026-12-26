@@ -1,0 +1,38 @@
+
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Main title */
+h1 {
+    color: #2c3e50;
+    font-size: 32px;
+}
+
+/* Button style */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #217dbb;
+}
+
+/* Sensor result */
+#resultat {
+    margin-top: 25px;
+    color: #27ae60;
+    font-size: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sensor Reading</title>
+</head>
+<body>
+
+    <h1>Sensor Simulation</h1>
+
+    <button onclick="lire_capteur()">
+        Read Sensor
+    </button>
+
+    <p id="resultat"></p>
+
+    <script>
+        function lire_capteur() {
+            document.getElementById("resultat").textContent =
+                "Lecture du capteur";
+        }
+    </script>
+
+</body>
+</html>
