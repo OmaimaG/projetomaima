@@ -28,6 +28,9 @@ button {
 button:hover {
     background-color: #217dbb;
 }
+button:hover {
+    background-color: #217dbb;
+}
 
 /* Sensor result */
 #resultat {
